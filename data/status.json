@@ -1,11 +1,11 @@
 {
-  "run_time": "2026-11-28T20:16:46Z",
-  "run_date": "2026-11-28",
+  "run_time": "2026-11-29T20:41:06Z",
+  "run_date": "2026-11-29",
   "first_run_date": "2026-11-10",
-  "days_with_success": 18,
-  "open": 13982,
+  "days_with_success": 19,
+  "open": 13983,
   "open_in_role": 196,
-  "new_today": 0,
+  "new_today": 3,
   "removed_today": 2,
   "sources": [
     {
@@ -37,7 +37,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 256,
+      "count": 257,
       "error": ""
     },
     {
@@ -53,7 +53,7 @@
       "employer": "Pinterest",
       "ats": "greenhouse",
       "ok": true,
-      "count": 165,
+      "count": 164,
       "error": ""
     },
     {
@@ -157,7 +157,7 @@
       "employer": "Bosch",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 1177,
+      "count": 1178,
       "error": ""
     },
     {
