@@ -1,12 +1,12 @@
 {
-  "run_time": "2026-12-02T10:58:43Z",
-  "run_date": "2026-12-02",
+  "run_time": "2026-12-03T15:08:13Z",
+  "run_date": "2026-12-03",
   "first_run_date": "2026-11-10",
-  "days_with_success": 21,
-  "open": 13942,
-  "open_in_role": 194,
-  "new_today": 136,
-  "removed_today": 165,
+  "days_with_success": 22,
+  "open": 13924,
+  "open_in_role": 192,
+  "new_today": 108,
+  "removed_today": 137,
   "sources": [
     {
       "name": "airbnb",
@@ -21,7 +21,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 764,
+      "count": 758,
       "error": ""
     },
     {
@@ -29,7 +29,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 178,
+      "count": 180,
       "error": ""
     },
     {
@@ -37,7 +37,7 @@
       "employer": "Coinbase",
       "ats": "greenhouse",
       "ok": true,
-      "count": 260,
+      "count": 258,
       "error": ""
     },
     {
@@ -45,7 +45,7 @@
       "employer": "Lyft",
       "ats": "greenhouse",
       "ok": true,
-      "count": 147,
+      "count": 141,
       "error": ""
     },
     {
@@ -53,7 +53,7 @@
       "employer": "Pinterest",
       "ats": "greenhouse",
       "ok": true,
-      "count": 155,
+      "count": 152,
       "error": ""
     },
     {
@@ -61,7 +61,7 @@
       "employer": "Reddit",
       "ats": "greenhouse",
       "ok": true,
-      "count": 149,
+      "count": 159,
       "error": ""
     },
     {
@@ -69,7 +69,7 @@
       "employer": "Instacart",
       "ats": "greenhouse",
       "ok": true,
-      "count": 92,
+      "count": 95,
       "error": ""
     },
     {
@@ -85,7 +85,7 @@
       "employer": "DoorDash",
       "ats": "greenhouse",
       "ok": true,
-      "count": 393,
+      "count": 394,
       "error": ""
     },
     {
@@ -101,7 +101,7 @@
       "employer": "Chime",
       "ats": "greenhouse",
       "ok": true,
-      "count": 79,
+      "count": 76,
       "error": ""
     },
     {
@@ -109,7 +109,7 @@
       "employer": "Palantir",
       "ats": "lever",
       "ok": true,
-      "count": 302,
+      "count": 304,
       "error": ""
     },
     {
@@ -117,7 +117,7 @@
       "employer": "Spotify",
       "ats": "lever",
       "ok": true,
-      "count": 104,
+      "count": 103,
       "error": ""
     },
     {
@@ -125,7 +125,7 @@
       "employer": "Ramp",
       "ats": "ashby",
       "ok": true,
-      "count": 181,
+      "count": 175,
       "error": ""
     },
     {
@@ -133,7 +133,7 @@
       "employer": "Notion",
       "ats": "ashby",
       "ok": true,
-      "count": 180,
+      "count": 177,
       "error": ""
     },
     {
@@ -141,7 +141,7 @@
       "employer": "Snowflake",
       "ats": "ashby",
       "ok": true,
-      "count": 384,
+      "count": 391,
       "error": ""
     },
     {
@@ -149,7 +149,7 @@
       "employer": "ServiceNow",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 952,
+      "count": 934,
       "error": ""
     },
     {
@@ -157,7 +157,7 @@
       "employer": "Bosch",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 1156,
+      "count": 1161,
       "error": ""
     },
     {
