@@ -645,3 +645,28 @@ run_time,date,source,ok,count,error
 2026-12-03T15:08:13Z,2026-12-03,mastercard,false,0,HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
 2026-12-03T15:08:13Z,2026-12-03,tyson,false,0,HTTPError: 429 Client Error: Too Many Requests for url: https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs
 2026-12-03T15:08:13Z,2026-12-03,uark-system,false,0,HTTPError: 429 Client Error: Too Many Requests for url: https://uasys.wd5.myworkdayjobs.com/wday/cxs/uasys/UASYS/jobs
+2026-12-04T20:58:14Z,2026-12-04,airbnb,true,190,
+2026-12-04T20:58:14Z,2026-12-04,stripe,true,750,
+2026-12-04T20:58:14Z,2026-12-04,robinhood,true,179,
+2026-12-04T20:58:14Z,2026-12-04,coinbase,true,260,
+2026-12-04T20:58:14Z,2026-12-04,lyft,true,147,
+2026-12-04T20:58:14Z,2026-12-04,pinterest,true,146,
+2026-12-04T20:58:14Z,2026-12-04,reddit,true,168,
+2026-12-04T20:58:14Z,2026-12-04,instacart,true,100,
+2026-12-04T20:58:14Z,2026-12-04,affirm,true,226,
+2026-12-04T20:58:14Z,2026-12-04,doordash,true,399,
+2026-12-04T20:58:14Z,2026-12-04,duolingo,true,58,
+2026-12-04T20:58:14Z,2026-12-04,chime,true,77,
+2026-12-04T20:58:14Z,2026-12-04,palantir,true,302,
+2026-12-04T20:58:14Z,2026-12-04,spotify,true,110,
+2026-12-04T20:58:14Z,2026-12-04,ramp,true,178,
+2026-12-04T20:58:14Z,2026-12-04,notion,true,176,
+2026-12-04T20:58:14Z,2026-12-04,snowflake,true,401,
+2026-12-04T20:58:14Z,2026-12-04,servicenow,true,0,
+2026-12-04T20:58:14Z,2026-12-04,bosch,true,1169,
+2026-12-04T20:58:14Z,2026-12-04,nvidia,false,0,HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs
+2026-12-04T20:58:14Z,2026-12-04,salesforce,false,0,HTTPError: 429 Client Error: Too Many Requests for url: https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs
+2026-12-04T20:58:14Z,2026-12-04,capital-one,false,0,HTTPError: 429 Client Error: Too Many Requests for url: https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs
+2026-12-04T20:58:14Z,2026-12-04,mastercard,false,0,HTTPError: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs
+2026-12-04T20:58:14Z,2026-12-04,tyson,false,0,HTTPError: 429 Client Error: Too Many Requests for url: https://tysonfoods.wd5.myworkdayjobs.com/wday/cxs/tysonfoods/TSN/jobs
+2026-12-04T20:58:14Z,2026-12-04,uark-system,false,0,HTTPError: 429 Client Error: Too Many Requests for url: https://uasys.wd5.myworkdayjobs.com/wday/cxs/uasys/UASYS/jobs
