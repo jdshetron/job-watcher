@@ -1,12 +1,12 @@
 {
-  "run_time": "2026-12-26T17:44:10Z",
-  "run_date": "2026-12-26",
+  "run_time": "2026-12-27T18:07:21Z",
+  "run_date": "2026-12-27",
   "first_run_date": "2026-11-10",
-  "days_with_success": 43,
-  "open": 12077,
+  "days_with_success": 44,
+  "open": 12075,
   "open_in_role": 162,
-  "new_today": 5,
-  "removed_today": 32,
+  "new_today": 1,
+  "removed_today": 5,
   "sources": [
     {
       "name": "airbnb",
@@ -21,7 +21,7 @@
       "employer": "Stripe",
       "ats": "greenhouse",
       "ok": true,
-      "count": 721,
+      "count": 722,
       "error": ""
     },
     {
@@ -29,7 +29,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 217,
+      "count": 218,
       "error": ""
     },
     {
@@ -157,7 +157,7 @@
       "employer": "Bosch",
       "ats": "smartrecruiters",
       "ok": true,
-      "count": 925,
+      "count": 922,
       "error": ""
     },
     {
@@ -173,7 +173,7 @@
       "employer": "Salesforce",
       "ats": "workday",
       "ok": true,
-      "count": 1159,
+      "count": 1158,
       "error": ""
     },
     {
