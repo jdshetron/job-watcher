@@ -1,12 +1,12 @@
 {
-  "run_time": "2026-12-31T19:58:04Z",
-  "run_date": "2026-12-31",
+  "run_time": "2027-01-01T19:59:52Z",
+  "run_date": "2027-01-01",
   "first_run_date": "2026-11-10",
-  "days_with_success": 48,
-  "open": 11936,
+  "days_with_success": 49,
+  "open": 11918,
   "open_in_role": 158,
-  "new_today": 14,
-  "removed_today": 43,
+  "new_today": 4,
+  "removed_today": 24,
   "sources": [
     {
       "name": "airbnb",
@@ -29,7 +29,7 @@
       "employer": "Robinhood",
       "ats": "greenhouse",
       "ok": true,
-      "count": 215,
+      "count": 201,
       "error": ""
     },
     {
@@ -53,7 +53,7 @@
       "employer": "Pinterest",
       "ats": "greenhouse",
       "ok": true,
-      "count": 135,
+      "count": 136,
       "error": ""
     },
     {
@@ -85,7 +85,7 @@
       "employer": "DoorDash",
       "ats": "greenhouse",
       "ok": true,
-      "count": 393,
+      "count": 394,
       "error": ""
     },
     {
@@ -173,7 +173,7 @@
       "employer": "Salesforce",
       "ats": "workday",
       "ok": true,
-      "count": 1102,
+      "count": 1094,
       "error": ""
     },
     {
@@ -181,7 +181,7 @@
       "employer": "Capital One",
       "ats": "workday",
       "ok": true,
-      "count": 1931,
+      "count": 1933,
       "error": ""
     },
     {
